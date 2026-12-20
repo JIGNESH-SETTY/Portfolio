@@ -1,0 +1,6 @@
+# Keep the Sites working copy and old previews on this computer.
+/orbit-site/
+/local-backups/
+Thumbs.db
+Desktop.ini
+.DS_Store
